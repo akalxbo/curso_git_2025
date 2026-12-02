@@ -1,0 +1,6 @@
+ls = listar diretorios
+cd = mudar diretorios
+pwd = mostra o diretorio de trabalho
+ls -a = lista diretorios + ocultos
+cd .. = muda para o diretorio anterior
+mkdir (nome) = cria uma pasta com o nome
