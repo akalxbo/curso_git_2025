@@ -4,3 +4,16 @@ pwd = mostra o diretorio de trabalho
 ls -a = lista diretorios + ocultos
 cd .. = muda para o diretorio anterior
 mkdir (nome) = cria uma pasta com o nome
+cat "nome do arquivo" = le o arquivo e exibe (cat comandos_bash.txt)
+git init . = torna a pasta especial e possivel de versionar os arquivos dentro dela
+rm -rf .git/ = remove a pasta selecionada o rf se refere a uma remocao forcada e de subpastas tambem
+git status = mostra como esta o diretorio
+git add = adiciona arquivos a serem commitados (git add comandos_bash.txt)
+
+git config --global user.email
+git config --global user.name
+(adicionam nome e email para o git entender quem assinou os commits)
+
+git config --global --list (lista usuarios e emails)
+
+git commit -m "descricao" = comita com a descricao colocada (git commit -m "primeiros comandos bash")
