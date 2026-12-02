@@ -6,7 +6,8 @@ cd .. = muda para o diretorio anterior
 mkdir (nome) = cria uma pasta com o nome
 cat "nome do arquivo" = le o arquivo e exibe (cat comandos_bash.txt)
 git init . = torna a pasta especial e possivel de versionar os arquivos dentro dela
-rm -rf .git/ = remove a pasta selecionada o rf se refere a uma remocao forcada e de subpastas tambem
+rm = remove um diretorio ou arquivo
+rm -rf .git/ = remove a pasta selecionada o rf se refere a uma remocao forcada e recursiva
 git status = mostra como esta o diretorio
 git add = adiciona arquivos a serem commitados (git add comandos_bash.txt)
 
